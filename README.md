@@ -20,3 +20,6 @@ This project is a CLI-based Python application that generates secure passwords a
 1 → Generate password  
 2 → Check strength  
 3 → Exit
+
+## Author 
+Himakshi Sharma,Student,VIT Bhopal (CSE CORE)
